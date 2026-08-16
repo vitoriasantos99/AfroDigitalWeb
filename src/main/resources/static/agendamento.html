@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfroDigital - Agendamento</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="pagina-container">
+
+        <div class="logo-pagina">
+            <img src="imagens/logo.png" alt="Logo AfroDigital">
+        </div>
+
+        <h1>AGENDAMENTO</h1>
+
+        <form id="agendamentoForm">
+
+            <div class="campo-agendamento">
+                <label for="cliente">CLIENTE</label>
+                <select id="cliente" name="cliente">
+                    <option value="">Selecione o cliente</option>
+                </select>
+            </div>
+
+            <div class="campo-agendamento">
+                <label for="servico">SERVIÇO</label>
+                <select id="servico" name="servico">
+                    <option value="">Selecione o serviço</option>
+                    <option value="Trança">Trança</option>
+                    <option value="Barba">Barba</option>
+                    <option value="Lavagem">Lavagem</option>
+                    <option value="Manicure">Manicure</option>
+                </select>
+            </div>
+
+            <div class="campo-agendamento">
+                <label for="data">DATA</label>
+                <input type="date" id="data" name="data">
+            </div>
+
+            <div class="campo-agendamento">
+                <label for="hora">HORA</label>
+                <input type="time" id="hora" name="hora">
+            </div>
+
+            <div class="acoes-pagina">
+                <button type="button" onclick="history.back()">Voltar</button>
+                <button type="submit">Agendar</button>
+            </div>
+
+        </form>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
